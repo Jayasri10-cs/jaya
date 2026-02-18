@@ -16,3 +16,5 @@ I hope to sharpen my skills in building efficient, modular, and well-formatted s
 
 ## Fun Fact
 I enjoy breaking down complex problems into simple, step-by-step solutions—it feels like solving a puzzle every time!
+## Aim
+To enhance my skills in web development and programming while learning to create efficient, modular, and well-structured solutions for real-world problems.
